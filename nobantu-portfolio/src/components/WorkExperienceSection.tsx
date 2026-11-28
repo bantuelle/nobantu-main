@@ -7,7 +7,7 @@ const experiences = [
     role: "Engineer",
     company: "Nintex",
     description: "Contributing to the development and continuous improvement of enterprise workflow and process automation products. Working across frontend and backend systems, including React-based microfrontends, .NET services, APIs, and cloud integrations. Contributing to feature development, production troubleshooting, technical debt reduction, and software quality through automated testing and continuous improvement. Exploring AI-driven engineering workflows while collaborating with engineering, QA, and product teams to deliver reliable, maintainable software.",
-    technologies: ["JavaScript", "TypeScript", "ReactJS", "Microfrontends", "C#", ".NET", "ASP.NET", "EF", "NodeJS", "Azure DevOps", "Azure CloudOps", "KQL", "SQL", "Github", "NUnit"],
+    technologies: ["JavaScript", "TypeScript", "ReactJS", "Microfrontends", "C#", ".NET", "ASP.NET", "EF", "NodeJS", "Azure DevOps", "Azure CloudOps", "KQL", "SQL", "Github", "NUnit","RAG","LLM Integrations","Microsoft Power Platform","Power Automate","AI Automation"],
     current: true,
   },
   {
